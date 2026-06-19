@@ -1,0 +1,2 @@
+Question: What is a computer?
+Answer: A computer is an electronic device that processes data according to a set of instructions called a program. It performs four main functions: Input, Processing, Storage, Output.

@@ -1,0 +1,21 @@
+A computer is an electronic device that processes data according to a set of instructions called a program. It performs four main functions:
+
+Input – Accepts data (e.g., via keyboard, mouse, sensors).
+
+Processing – Manipulates, calculates, or organizes data using a central processing unit (CPU).
+
+Storage – Saves data temporarily (RAM) or permanently (hard drive, SSD).
+
+Output – Displays or sends results (e.g., on screen, printer, speakers).
+
+Types of Computers:
+Personal Computer (PC) – Used by individuals (e.g., desktops, laptops).
+
+Servers – Provide data/services to other computers.
+
+Supercomputers – Perform complex calculations at high speed.
+
+Embedded Systems – Built into other devices (e.g., cars, washing machines).
+
+In Short:
+A computer is a programmable machine that can store, retrieve, and process data efficiently.

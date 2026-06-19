@@ -1,0 +1,1 @@
+A computer is an advanced electronic machine that follows instructions provided by software to manipulate data. It executes four essential operations: input (e.g., via mouse, keyboard), processing (by CPU), storage (temporary in RAM or permanently in drives), and output (displayed on monitor, printed, or transmitted). 
