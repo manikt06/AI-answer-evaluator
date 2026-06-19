@@ -1,0 +1,8 @@
+language-tool-python
+sentence-transformers
+scikit-learn
+fastapi
+uvicorn
+python-multipart
+pillow
+pytesseract 
